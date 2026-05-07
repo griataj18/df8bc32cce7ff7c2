@@ -1,0 +1,8 @@
+Video URL:
+https://griataj18.github.io/player/?list=https://raw.githubusercontent.com/griataj18/df8bc32cce7ff7c2/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://griataj18.github.io/player/?list=https://raw.githubusercontent.com/griataj18/df8bc32cce7ff7c2/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/0dff03e659cd22ce880e8d47ec48e093.ass
